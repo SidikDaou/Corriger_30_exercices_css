@@ -1,0 +1,46 @@
+*, ::before, ::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    background:  #282937;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow-x: hidden;
+}
+
+.anim_color {
+    width: 400px;
+    height: 200px;
+    background: linear-gradient(270deg, #ff0057, #0099ff, #22ff00, #ffbb00);
+    background-size: 800% 800%;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: colorShift 10s ease infinite;
+}
+
+
+@keyframes colorShift {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    75% {background-position: 50% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+.anim_color h1 {
+    color: white;
+    font-family: 'Arial', sans-serif;
+    font-size: 2.5rem;
+}
+
+.anim_color h1:hover {
+    color: #ffdd57;
+    transition: color 0.5s ease;
+}

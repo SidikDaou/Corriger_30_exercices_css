@@ -1,0 +1,100 @@
+*,
+::before,
+::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #333;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    width: 400px;
+    height: 400px;
+    margin: 100px auto;
+}
+
+.c1 {background: salmon;}
+.c2 {background: lightblue;}
+.c3 {background: lightgreen;}
+.c4 {background: khaki;}
+.c5 {background: sandybrown;}
+.c6 {background: slateblue;}
+
+
+/*
+Trouve 6 façons de parfaitement centrer
+un élément sur x & y.
+Horizontalement et Verticalement.
+*/
+
+/* 1 */
+
+.c1 {
+  display: flex;
+}
+.c1 h1 {
+  margin: auto;
+    
+}
+
+
+/* 2 */
+
+.c2 {
+  text-align: center;
+}
+.c2 h1 {
+      padding-top: 180px;
+}
+
+
+/* 3 */
+
+.c3 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.c3 h1{
+
+}
+
+
+/* 4 */
+
+.c4 {
+    display:grid;
+}
+.c4 h1 {
+    align-self: center;
+    justify-self: center;
+}
+
+
+/* 5 */
+
+.c5 {
+  display: grid;
+  justify-content: center;
+  align-content: center;
+}
+.c5 h1 {
+
+}
+
+
+/* 6 */
+
+.c6 {
+      text-align: center;
+}
+.c6 h1 {
+      line-height: 400px;
+} 
+
+
+

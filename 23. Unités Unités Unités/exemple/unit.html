@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Les Unités en CSS — Démonstration Interactive</title>
+<style>
+  body {
+    font-family: "Segoe UI", sans-serif;
+    background: #f5f7fa;
+    color: #333;
+    margin: 0;
+    padding: 40px;
+    line-height: 1.6;
+  }
+
+  h1, h2 {
+    text-align: center;
+    color: #2b2d42;
+  }
+
+  section {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    margin: 40px auto;
+    width: 90%;
+    max-width: 900px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+
+  .example {
+    border: 2px dashed #ccc;
+    border-radius: 8px;
+    padding: 20px;
+    margin-top: 10px;
+    text-align: center;
+    transition: 0.3s;
+  }
+
+  .example:hover {
+    background: #f0f8ff;
+  }
+
+  /* --- PX --- */
+  .px-box {
+    width: 200px;
+    height: 100px;
+    background: #90e0ef;
+  }
+
+  /* --- % --- */
+  .percent-container {
+    width: 300px;
+    background: #ffb703;
+    padding: 10px;
+  }
+  .percent-box {
+    width: 50%;
+    height: 50px;
+    background: #023047;
+  }
+
+  /* --- EM --- */
+  .em-container {
+    font-size: 16px;
+  }
+  .em-box {
+    font-size: 2em; /* 2 × le parent */
+    padding: 1em; /* dépend aussi du texte */
+    background: #8ecae6;
+  }
+
+  /* --- REM --- */
+  html { font-size: 16px; } /* base */
+  .rem-box {
+    font-size: 2rem; /* 2 × la taille racine */
+    padding: 1rem;
+    background: #219ebc;
+  }
+
+  /* --- VW / VH --- */
+  .vwvh-box {
+    width: 50vw;
+    height: 20vh;
+    background: #fb8500;
+  }
+
+  /* --- VMIN / VMAX --- */
+  .vminvmax-box {
+    width: 20vmin;
+    height: 20vmax;
+    background: #ff006e;
+  }
+
+  /* --- CH / EX --- */
+  .ch-box {
+    width: 20ch; /* largeur de 20 caractères “0” */
+    background: #8338ec;
+    color: white;
+    padding: 10px;
+  }
+
+  .ex-box {
+    font-size: 30px;
+    height: 5ex; /* hauteur relative à la lettre x */
+    background: #3a86ff;
+    color: white;
+  }
+
+  /* --- GRID pour disposition --- */
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+  }
+</style>
+</head>
+<body>
+
+<h1>🎨 Les Unités CSS — Démonstration Visuelle</h1>
+
+<section>
+  <h2>📏 Unités absolues : px</h2>
+  <p>Les <strong>pixels (px)</strong> sont des unités fixes. Elles ne changent pas selon le parent ou la taille de la fenêtre.</p>
+  <div class="example">
+    <div class="px-box"></div>
+    <p>→ Ce bloc fait <b>200px × 100px</b>.</p>
+  </div>
+</section>
+
+<section>
+  <h2>📐 Unités relatives : %</h2>
+  <p>Le pourcentage (%) dépend de la taille du parent.</p>
+  <div class="example percent-container">
+    <div class="percent-box"></div>
+    <p>→ Ce bloc fait <b>50%</b> de la largeur du parent.</p>
+  </div>
+</section>
+
+<section>
+  <h2>🔤 Unités relatives au texte : em</h2>
+  <p><strong>1em</strong> = la taille de la police du parent.</p>
+  <div class="example em-container">
+    <div class="em-box">Texte en 2em</div>
+  </div>
+</section>
+
+<section>
+  <h2>🔡 Unités relatives à la racine : rem</h2>
+  <p><strong>1rem</strong> = la taille de la police du document (html).</p>
+  <div class="example">
+    <div class="rem-box">Texte en 2rem</div>
+  </div>
+</section>
+
+<section>
+  <h2>🪟 Unités liées à la fenêtre : vw / vh</h2>
+  <p><strong>vw</strong> = 1% de la largeur de la fenêtre, <strong>vh</strong> = 1% de la hauteur.</p>
+  <div class="example">
+    <div class="vwvh-box"></div>
+    <p>→ 50vw = moitié de la largeur de ton écran.</p>
+  </div>
+</section>
+
+<section>
+  <h2>📲 Unités dynamiques : vmin / vmax</h2>
+  <p><strong>vmin</strong> = 1% du côté le plus petit de la fenêtre, <strong>vmax</strong> = 1% du plus grand.</p>
+  <div class="example">
+    <div class="vminvmax-box"></div>
+    <p>→ Taille varie selon orientation (portrait/paysage).</p>
+  </div>
+</section>
+
+<section>
+  <h2>⌨️ Unités typographiques : ch / ex</h2>
+  <div class="grid">
+    <div class="example">
+      <div class="ch-box">Largeur : 20ch</div>
+      <p>→ Largeur = 20 caractères "0".</p>
+    </div>
+
+    <div class="example">
+      <div class="ex-box">Hauteur : 5ex</div>
+      <p>→ Hauteur basée sur la lettre “x”.</p>
+    </div>
+  </div>
+</section>
+
+<footer style="text-align:center; margin-top:40px; color:#555;">
+  © 2025 - Démonstration interactive des unités CSS
+</footer>
+
+</body>
+</html>

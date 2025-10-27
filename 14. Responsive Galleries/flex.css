@@ -1,0 +1,46 @@
+*,
+::before,
+::after {
+  margin: 0;
+  padding: 0;
+  /* box-sizing: border-box; */
+}
+
+body {
+  font-family: Raleway, sans-serif;
+  height: 100vh;
+  background: #fff;
+}
+
+h1 {
+  color: #333;
+  text-align: center;
+  font-size: 40px;
+  font-family: Arial, Helvetica, sans-serif;
+  margin-top: 50px;
+}
+
+/* Flex galery */
+
+.galerie {
+  display: flex;
+  justify-content: center;
+  margin: 70px auto 0;
+  width:80%;
+  max-width: 1300px;
+  flex-wrap: wrap;
+  background-color:red;
+}
+
+.item {
+  width: 300px;
+  height: 200px;
+  margin: 10px;
+  overflow: hidden;
+}
+.item img {
+  width: 100%;
+  height: auto;
+}
+
+

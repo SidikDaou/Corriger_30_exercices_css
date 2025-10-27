@@ -1,0 +1,40 @@
+*, ::before, ::after {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    height: 100vh;
+    background: #fff;
+    font-family: Raleway, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.click {
+    padding: 20px 30px;
+    font-size: 24px;
+    font-weight: 700;
+    border-radius: 20px;
+    border: none;
+    background: #222;
+    color: #fff;
+    cursor: pointer;
+    
+}
+
+.click:hover {
+    background: #000;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+    transform: translateY(-3px);
+}
+
+.click:active {
+    background:none;
+    transform: scale(0.95);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    border:2px solid #000;
+    color: #000;
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>pseudo-classes CSS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1> Démo des Pseudo-classes CSS </h1>
+
+  <section>
+    <h2>1. Interaction utilisateur</h2>
+    <button>Survole ou clique-moi</button><br><br>
+    <input type="text" placeholder="Clique ici pour voir :focus">
+  </section>
+
+  <section>
+    <h2>2. Structure : first-child, last-child, nth-child</h2>
+    <ul>
+      <li>Élément 1</li>
+      <li>Élément 2</li>
+      <li>Élément 3</li>
+      <li>Élément 4</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>3. États de formulaires</h2>
+    <form>
+      <input type="email" placeholder="Email (valide pour vert)" required><br><br>
+      <input type="text" value="Désactivé" disabled><br><br>
+
+      <input type="checkbox" id="c1">
+      <label for="c1">Coche-moi pour voir :checked</label>
+    </form>
+  </section>
+
+  <section>
+    <h2>4. Sélecteurs logiques et avancés</h2>
+    <p>Paragraphe simple (ciblé par :not(.important))</p>
+    <p class="important">Paragraphe important (non filtré)</p>
+    <article>
+      <p>Article sans image</p>
+    </article>
+    <article>
+      <p>Article avec image (ciblé par :has(img))</p>
+      <img src="https://via.placeholder.com/100" alt="exemple">
+    </article>
+    <div></div>
+  </section>
+
+</body>
+</html>

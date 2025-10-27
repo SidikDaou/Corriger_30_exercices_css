@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tous les types d'inputs</title>
+<style>
+  body { font-family: Arial; background: #f7f7f7; padding: 30px; }
+  section { background: white; padding: 20px; margin-bottom: 25px; border-radius: 8px; }
+  label { display: block; margin-bottom: 8px; font-weight: bold; }
+  input { margin-bottom: 15px; display: block; padding: 5px; }
+</style>
+</head>
+<body>
+
+<h1>🎯 Tous les types d’input HTML5</h1>
+
+<section>
+  <label>Textuels :</label>
+  <input type="text" placeholder="Nom">
+  <input type="password" placeholder="Mot de passe">
+  <input type="email" placeholder="Email">
+  <input type="search" placeholder="Rechercher">
+  <input type="tel" placeholder="Téléphone">
+  <input type="url" placeholder="https://...">
+</section>
+
+<section>
+  <label>Numériques :</label>
+  <input type="number" min="0" max="10">
+  <input type="range" min="0" max="100" value="50">
+</section>
+
+<section>
+  <label>Dates & heures :</label>
+  <input type="date">
+  <input type="month">
+  <input type="week">
+  <input type="time">
+  <input type="datetime-local">
+</section>
+
+<section>
+  <label>Choix :</label>
+  <input type="checkbox"> Case à cocher
+  <input type="radio" name="choix"> Radio 1
+  <input type="radio" name="choix"> Radio 2
+</section>
+
+<section>
+  <label>Fichiers & médias :</label>
+  <input type="file">
+  <input type="image" src="https://via.placeholder.com/100" alt="Envoyer">
+</section>
+
+<section>
+  <label>Boutons :</label>
+  <input type="button" value="Bouton simple">
+  <input type="submit" value="Envoyer">
+  <input type="reset" value="Réinitialiser">
+</section>
+
+<section>
+  <label>Couleur :</label>
+  <input type="color" value="#ff0000">
+</section>
+
+<section>
+  <label>Champ caché :</label>
+  <input type="hidden" value="1234">
+  (non visible à l’écran)
+</section>
+
+</body>
+</html>

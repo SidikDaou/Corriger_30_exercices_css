@@ -1,0 +1,61 @@
+/* Utilisez Flexbox pour résoudre ces problèmes liés aux Navbars. */
+/* Nav #1 */
+/* Centrer sur X */
+
+.nav-1{
+    display: flex;
+    justify-content: center;
+}
+
+
+
+
+/* Nav #2 */
+/* Centrer sur Y et afficher les boutons à droite */
+.nav-2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-2 .sign-in-btn, .sign-up-btn{
+    align-self: end;
+}
+
+
+/* Nav #3 */
+/* Mettre l'icône à gauche et les liens à droite */
+.nav-3  a{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+
+/* Nav #4 */
+/* Mettre l'icône Saturne au milieu et les liens à gauche */
+.logo-link{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Nav #5 */
+/* Centrer les éléments sur Y */
+/* Mettre les textes au centre sur X */
+/* Afficher la patte de chat à gauche */
+/* Afficher les trois icônes à droite */
+.nav-5{
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+}
+
+.logo-link{
+    align-self: flex-start;
+}
+
+.nav-right{
+    align-self: flex-end;
+}

@@ -1,0 +1,114 @@
+*,
+::before,
+::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; 
+}
+
+body {
+  font-family: Raleway, sans-serif;
+  background: #222;
+  padding-bottom: 400px;
+}
+
+p {
+  text-align: center;
+  font-size: 25px;
+  color: #f1f1f1;
+  margin-top: 50px;
+  font-size: 50px;
+}
+
+.box {
+  background: crimson;
+  font-size: 20px;
+  color: #f1f1f1;
+  padding: 10px;
+}
+
+
+/* Grid 1 */
+/* row = 150px */
+
+.grid1 {
+  max-width: 600px;
+  margin: 15px auto 150px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
+  grid-gap: 10px;
+}
+
+.box{
+  height: 200px;
+}
+
+
+
+/* Grid 2 */
+/* row = 200px */
+
+.grid2 {
+  max-width: 600px;
+  margin: 15px auto 150px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  grid-template-areas: 
+    "box1 box1 box2"
+    "box3 box4 box2";
+  grid-gap: 10px;
+  background-color: #fff;
+  padding: 10px;
+}
+
+.grid2 .b1 {
+  grid-area: box1;
+}
+.grid2 .b2 {
+  grid-area: box2;
+}
+.grid2 .b3 {
+  grid-area: box3;
+}
+.grid2 .b4 {
+  grid-area: box4;
+}
+
+
+
+
+/* Grid 3 */
+/* Essayez de nommer les cellules des grilles */
+/* row = 100px */
+
+.grid3 {
+  max-width: 600px;
+  margin: 15px auto 150px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-rows: 200px 200px 200px;
+  grid-template-areas: "box1 box1 box2 box2" 
+                       "box3 box4 box4 box4" 
+                       "box5 box5 box5 box5";
+  gap: 10px;
+  background-color: #fff;
+  padding: 10px;
+}
+
+.grid3 .b1 {
+  grid-area: box1;
+}
+.grid3 .b2 {
+  grid-area: box2;
+}
+.grid3 .b3 {
+  grid-area: box3;
+}
+.grid3 .b4 {
+  grid-area: box4;
+}
+.grid3 .b5 {
+  grid-area: box5;
+}
